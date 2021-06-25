@@ -1,1 +1,2 @@
 - [データベース設計](https://app.diagrams.net/)
+- [参考にしたディレクトリ構造](https://note.com/tabelog_frontend/n/n07b4077f5cf3)
