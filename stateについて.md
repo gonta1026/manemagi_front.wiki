@@ -1,0 +1,4 @@
+- `atoms`、`molscules`にstateを呼び出す時はそれがpageの処理に依存するものでないかを確認して使用してください。（迷ったらpagesに配置）
+- 全ページで共通の処理を`CommonWrapTemplate`にで状態をおいてもいいです。
+- Reduxでグローバル管理するのは`Setting`の`User`の状態のみとします。それ以外はグローバル使うのはやめましょう
+- 基本的にstateはpagesに持たせてください。
