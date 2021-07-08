@@ -5,3 +5,4 @@
 - [stateについて](https://github.com/gonta1026/manemagi_front/wiki/state%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [API通信について](https://github.com/gonta1026/manemagi_front/wiki/API%E9%80%9A%E4%BF%A1%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [API側のリポジトリ](https://github.com/gonta1026/manemagi_api/)
+- [Gitについて]()
