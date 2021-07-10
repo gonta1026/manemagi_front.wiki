@@ -12,4 +12,3 @@
 - コメントをしたもに対しては必ず絵文字、もしくはコメントでリアクションをしてください。
 - プルリクのテンプレートを活用ください。
 - プルリクエストのタイトルはIssueと合わせて、Issueの番号を入れてくださいください。[こちら](https://github.com/gonta1026/manemagi_front/blob/main/.github/pull_request_template.md)を参考
-- プルリクエストのタイトルはIssueと合わせてください。
