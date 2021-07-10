@@ -1,4 +1,4 @@
-- postmanに下記のjsonをimportしてください。tokenはあくまでサンプルです。
+- postmanに下記をjsonファイルにしてPostmanにimportしてください。※tokenはあくまでサンプルですので実際のログインユーザー用のtokenをセットしてください。
 ```json
 {
 	"info": {
